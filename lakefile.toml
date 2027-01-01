@@ -1,0 +1,43 @@
+name = "ConantGasket"
+defaultTargets = ["Challenge", "Solution"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.37.0"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"
+
+[[lean_lib]]
+name = "Six"
+
+[[lean_lib]]
+name = "Recovery"
+
+[[lean_lib]]
+name = "TailBudget"
+
+[[lean_lib]]
+name = "Space"
+
+[[lean_lib]]
+name = "Operators"
+
+[[lean_lib]]
+name = "Decay"
+
+[[lean_lib]]
+name = "Shell"
+
+[[lean_lib]]
+name = "Projection"
+
+[[lean_lib]]
+name = "Infinite"
+
+[[lean_lib]]
+name = "Words"

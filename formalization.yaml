@@ -1,0 +1,44 @@
+version: v0.4
+project:
+  name: Sharp recovery from six dyadic words in two eight-coordinate systems
+  description: For each of two explicit pairs of eight-dimensional operators over the 2-adic
+    numbers, eight scalar readings of six normalized words control every input coordinate. The
+    uniform factor two is optimal.
+  authors:
+  - Justin Candler
+  responsible_maintainers:
+  - Justin Candler
+  license: MIT
+classification:
+  arxiv:
+  - math.NT
+  msc2020:
+  - 11S82
+sources:
+- title: Conant gasket research notes, finite dyadic word recovery
+  type: other
+  relationship: adapts
+  note: Private research notes and prior Lean development, revision 8b7f1017974cba056d6ca9d72853d3d7718b37a6.
+    This snapshot includes the proofs needed for the stated claims. The earlier repository is
+    private and its history cannot be independently inspected here.
+automation:
+  methods:
+  - method: agent
+    tool_setup: OpenAI Codex with Lean 4 and Mathlib
+  notes: Justin Candler directed the project. AI agents produced substantial portions of the
+    mathematics, Lean code and documentation. The broader investigation used Gemini and Google
+    Co-Scientist. OpenAI Codex adapted the earlier Lean sources to modules, isolated the statements
+    and ran the checks. This is an agent review. No independent human review or priority claim
+    is asserted. Novelty is unknown.
+review:
+  status: agent-reviewed
+  notes: Checked quantifiers and limitations against explicit definitions, independent arithmetic
+    tests and local Lean exports. No human sign-off asserted.
+scope:
+  coverage: For each of two explicit pairs of eight-dimensional operators over the 2-adic numbers,
+    eight scalar readings of six normalized words control every input coordinate. The uniform
+    factor two is optimal.
+  limitations: The uniform constant is sharp. The coordinate bounds need not all be sharp. Ambient
+    infinite-dimensional decay, interference estimates and extension from this finite block
+    are outside the claim.
+related_formalizations: []
